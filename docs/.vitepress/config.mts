@@ -136,6 +136,7 @@ export default defineConfig({
                             text: "STDP Training",
                             link: "/examples/stdp-training",
                         },
+                        { text: "Running a Lab Plan", link: "/examples/lab-plan" },
                     ],
                 },
             ],
